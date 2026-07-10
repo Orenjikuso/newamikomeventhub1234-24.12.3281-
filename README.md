@@ -1,4 +1,6 @@
 # EventHub
+# Muhammad Adam Siswantoro
+# 24.12.3281
 
 EventHub adalah aplikasi pemesanan tiket event berbasis Laravel 12 dengan fitur autentikasi admin/user, manajemen event, keranjang pembelian, checkout, dan tampilan e-ticket.
 
